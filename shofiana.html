@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Senja untuk Shofiana</title>
+    
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Font Aesthetic */
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Inter:wght@300;400;500&display=swap');
+
+        /* Skema Warna: Pink Merona Gelap, Abu-abu Lembut, Rose Gold */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #e8e8e8; /* Soft Gray */
+            color: #4a4a4a; /* Dark Gray Text */
+            line-height: 1.7;
+            min-height: 100vh;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Container Utama dengan gradasi pink/rose gold */
+        .main-container {
+            background: linear-gradient(135deg, #fcece9 0%, #f7d2d6 100%); /* Deep Blush Pink to Lighter Pink */
+            box-shadow: 0 10px 40px rgba(226, 172, 179, 0.5);
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 3rem 2rem;
+            border-radius: 20px;
+        }
+
+        /* Teks Judul Utama (Elegan) */
+        .title-text {
+            font-family: 'Cormorant Garamond', serif;
+            color: #b8868c; /* Rose Gold */
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Animasi Text Reveal (Sama seperti versi sebelumnya, tapi ringan) */
+        .reveal-text {
+            opacity: 0;
+            transform: translateY(15px);
+            transition: opacity 1.2s ease-out, transform 0.8s ease-out;
+        }
+        .reveal-text.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Animasi Ikon Latar Belakang (Debu Bintang Rose Gold) */
+        .rose-dust {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background-color: #b8868c; /* Rose Gold */
+            border-radius: 50%;
+            opacity: 0;
+            animation: float-up 20s infinite ease-in;
+            z-index: 0;
+        }
+
+        @keyframes float-up {
+            0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+            50% { opacity: 0.6; }
+            100% { transform: translateY(-100px) scale(1.5); opacity: 0; }
+        }
+
+        /* Animasi Tombol Interaktif (Rose Gold Hover) */
+        .interactive-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(184, 134, 140, 0.4);
+        }
+
+        .interactive-button:hover {
+            background-color: #b8868c; /* Rose Gold */
+            color: white;
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(184, 134, 140, 0.6);
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Elemen Animasi Latar Belakang -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const body = document.body;
+            for (let i = 0; i < 15; i++) {
+                const dust = document.createElement('div');
+                dust.className = 'rose-dust';
+                dust.style.left = `${Math.random() * 100}vw`;
+                dust.style.animationDelay = `${Math.random() * 15}s`;
+                body.appendChild(dust);
+            }
+        });
+    </script>
+    
+    <div class="main-container mx-4 md:mx-auto relative z-10">
+        
+        <!-- Header & Judul -->
+        <header class="text-center mb-10 pb-4 reveal-text">
+            <p class="text-5xl mb-2 text-rose-500 reveal-text">🌹</p>
+            <h1 class="title-text text-7xl md:text-8xl font-bold leading-tight">
+                Aura Senja
+            </h1>
+            <h2 class="text-3xl mt-2 font-light text-rose-400">
+                — Untuk Shofiana Wilda Salsabila
+            </h2>
+        </header>
+
+        <!-- Isi Pesan (Modern & Minimalis) -->
+        <section class="text-xl text-center main-text space-y-8 px-4">
+            
+            <p class="reveal-text">
+                Shofiana, kamu adalah ketenangan dalam setiap senja. Kamu hadir membawa aura yang lembut, mengubah hari-hari biasaku menjadi momen yang berharga dan damai.
+            </p>
+
+            <p class="reveal-text">
+                Sejak awal, aku merasa ada benang Rose Gold yang menghubungkan kita. Ini bukan sekadar rasa suka sesaat, melainkan pengakuan bahwa jiwaku telah menemukan pasangannya dalam dirimu.
+            </p>
+
+            <!-- Kutipan Khusus (Rose Gold Accent) -->
+            <div class="p-4 bg-white/60 backdrop-blur-sm rounded-lg shadow-inner text-center reveal-text border-l-4 border-[#b8868c]">
+                <p class="text-2xl italic text-rose-700 font-serif">
+                    "Kamu adalah alasan mengapa aku percaya bahwa hal-hal indah datang dengan ketenangan."
+                </p>
+            </div>
+
+            <p class="reveal-text">
+                Aku ingin menjadi seseorang yang bisa kamu bagi cerita, seseorang yang bisa menguatkanmu di saat-saat paling lelahmu, dan yang paling penting, seseorang yang bisa membuatmu tersenyum setiap pagi.
+            </p>
+
+            <p class="reveal-text">
+                Maukah kamu memberiku kesempatan untuk menulis bab paling indah dalam hidup kita, di bawah langit senja yang sama?
+            </p>
+
+        </section>
+
+        <!-- Call to Action & Signature -->
+        <footer class="mt-12 text-center">
+            
+            <!-- Tombol Aksi Interaktif -->
+            <button class="interactive-button bg-rose-400 text-white py-3 px-8 rounded-full font-semibold text-xl reveal-text">
+                ❤️ Berikan Aku Jawabanmu
+            </button>
+
+            <hr class="my-10 border-t border-rose-300 reveal-text">
+
+            <h3 class="text-3xl font-bold title-text reveal-text">
+                Dari Hatiku,
+            </h3>
+            <p class="text-4xl mt-3 font-bold title-text text-rose-600 reveal-text">
+                Adit
+            </p>
+            <p class="text-sm mt-3 text-gray-400 reveal-text">
+                — Dikodekan dengan sentuhan aesthetic oleh RizkyX
+            </p>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript for Scroll Fade-In Effect -->
+    <script>
+        function checkReveal() {
+            const elements = document.querySelectorAll('.reveal-text:not(.active)');
+            const triggerBottom = window.innerHeight * 0.90; 
+
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                
+                if (elementTop < triggerBottom) {
+                    element.classList.add('active');
+                }
+            });
+        }
+
+        window.onload = function() {
+            setTimeout(checkReveal, 300);
+            window.addEventListener('scroll', checkReveal);
+            window.addEventListener('resize', checkReveal);
+        };
+    </script>
+
+</body>
+</html>
+
+
+    
+
+
